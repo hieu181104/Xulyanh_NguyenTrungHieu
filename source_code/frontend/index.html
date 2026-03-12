@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xử lý ảnh</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="header">
+        <h1>ỨNG DỤNG LỌC THÔNG CAO TRONG XỬ LÝ ẢNH</h1>
+        <p>Lọc thông cao trong miền không gian và miền tần số - K225480106019 - Nguyễn Trung Hiếu</p>
+    </div>
+
+    <div class="control-panel">
+        <label for="imageInput" class="custom-file-upload">
+            Chọn ảnh từ máy tính
+        </label>
+        <input type="file" id="imageInput" accept="image/*">
+        <button onclick="uploadImage()" class="btn-process">Xử lý ảnh ngay</button>
+    </div>
+
+    <div class="main-container">
+        <div class="image-card">
+            <h3>Ảnh gốc</h3>
+            <div class="img-wrapper">
+                <img id="original">
+            </div>
+        </div>
+
+        <div class="image-card">
+            <h3>Miền không gian</h3>
+            <div class="img-wrapper">
+                <img id="spatial">
+            </div>
+            <span class="badge">Spatial Domain</span>
+        </div>
+
+        <div class="image-card">
+            <h3>Miền tần số</h3>
+            <div class="img-wrapper">
+                <img id="frequency">
+            </div>
+            <span class="badge blue">Frequency Domain</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

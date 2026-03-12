@@ -1,0 +1,134 @@
+:root {
+    --primary-color: #2563eb;
+    --bg-color: #f8fafc;
+    --card-bg: #ffffff;
+    --text-color: #1e293b;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+}
+
+.header {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.header h1 {
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 5px;
+}
+
+/* Control Panel */
+.control-panel {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;    
+    width: fit-content;        
+    margin: 0 auto 40px auto;
+    gap: 15px;
+    align-items: center;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+input[type="file"] {
+    display: none;
+}
+
+.custom-file-upload, .btn-process {
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.custom-file-upload {
+    border: 2px dashed #cbd5e1;
+    color: #64748b;
+}
+
+.custom-file-upload:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.btn-process {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+}
+
+.btn-process:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Image Cards Area */
+.main-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.image-card {
+    background: var(--card-bg);
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.image-card:hover {
+    transform: translateY(-5px);
+}
+
+.image-card h3 {
+    font-size: 1.1rem;
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #475569;
+}
+
+.img-wrapper {
+    width: 100%;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Giữ nguyên tỷ lệ ảnh không bị méo */
+}
+
+.badge {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    background: #f1f5f9;
+    color: #64748b;
+    font-weight: 600;
+}
+
+.badge.blue {
+    background: #dbeafe;
+    color: #1e40af;
+}
